@@ -1,0 +1,46 @@
+{
+  "name": "theme-kids",
+  "type": "registry:theme",
+  "title": "Latent Verse Kids",
+  "description": "Emerald + Mint Kids Theme",
+  "cssVars": {
+    "light": {
+      "background": "150 30% 2%",
+      "foreground": "140 20% 96%",
+      "card": "150 25% 5%",
+      "card-foreground": "140 20% 96%",
+      "primary": "152 69% 40%",
+      "primary-foreground": "0 0% 100%",
+      "secondary": "151 40% 12%",
+      "secondary-foreground": "140 20% 96%",
+      "muted": "150 20% 10%",
+      "muted-foreground": "140 15% 65%",
+      "accent": "151 77% 67%",
+      "accent-foreground": "150 30% 2%",
+      "border": "150 30% 12%",
+      "input": "150 30% 12%",
+      "ring": "152 69% 40%",
+      "destructive": "0 62% 50%",
+      "destructive-foreground": "0 0% 100%"
+    },
+    "dark": {
+      "background": "150 30% 2%",
+      "foreground": "140 20% 96%",
+      "card": "150 25% 5%",
+      "card-foreground": "140 20% 96%",
+      "primary": "152 69% 40%",
+      "primary-foreground": "0 0% 100%",
+      "secondary": "151 40% 12%",
+      "secondary-foreground": "140 20% 96%",
+      "muted": "150 20% 10%",
+      "muted-foreground": "140 15% 65%",
+      "accent": "151 77% 67%",
+      "accent-foreground": "150 30% 2%",
+      "border": "150 30% 12%",
+      "input": "150 30% 12%",
+      "ring": "152 69% 40%",
+      "destructive": "0 62% 50%",
+      "destructive-foreground": "0 0% 100%"
+    }
+  }
+}
